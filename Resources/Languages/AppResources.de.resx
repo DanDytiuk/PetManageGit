@@ -1039,6 +1039,51 @@
   <data name="Breed_Chihuahua" xml:space="preserve">
     <value>Chihuahua</value>
   </data>
+  <data name="Breed_Chongqing" xml:space="preserve">
+    <value>Chongqing</value>
+  </data>
+  <data name="Breed_Sharpey" xml:space="preserve">
+    <value>Shar Pei</value>
+  </data>
+  <data name="Breed_Sheltie" xml:space="preserve">
+    <value>Schottischer Schäferhund</value>
+  </data>
+  <data name="Breed_ShihTzu" xml:space="preserve">
+    <value>Chrysanthemenhund</value>
+  </data>
+  <data name="Breed_Schipperke" xml:space="preserve">
+    <value>Skipperhund</value>
+  </data>
+  <data name="Breed_ScottishGreyhound" xml:space="preserve">
+    <value>Schottischer Windhund</value>
+  </data>
+  <data name="Breed_ScottishSetter" xml:space="preserve">
+    <value>Schottischer Setter</value>
+  </data>
+  <data name="Breed_EntlebucherZennenhund" xml:space="preserve">
+    <value>Entlebucher Sennenhund</value>
+  </data>
+  <data name="Breed_AiredaleTerrier" xml:space="preserve">
+    <value>Airedale</value>
+  </data>
+  <data name="Breed_EstonianHound" xml:space="preserve">
+    <value>Estnischer Jagdhund</value>
+  </data>
+  <data name="Breed_SouthAfricanBoerboel" xml:space="preserve">
+    <value>Südafrikanischer Boerboel</value>
+  </data>
+  <data name="Breed_SouthRussianShepherd" xml:space="preserve">
+    <value>Südrussischer Schäferhund</value>
+  </data>
+  <data name="Breed_Jagdterrier" xml:space="preserve">
+    <value>Jagdterrier</value>
+  </data>
+  <data name="Breed_JapaneseChin" xml:space="preserve">
+    <value>Japanisches Kinn</value>
+  </data>
+  <data name="Breed_JapaneseSpitz" xml:space="preserve">
+    <value>Japanischer Spitz</value>
+  </data>
   <data name="Breed_NorwichTerrier" xml:space="preserve">
     <value>Norwich Terrier</value>
   </data>

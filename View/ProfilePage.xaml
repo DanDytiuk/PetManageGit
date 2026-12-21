@@ -45,12 +45,20 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                                Text="Имя питомца :"
-                                VerticalOptions="Center"
-                                HorizontalTextAlignment="Start"
-                                MinimumWidthRequest="100"
-                                MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+                            
+                            <Image Source="name_pet.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Имя питомца :"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+                            
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                 Text="{Binding ProfileNamePet}"
@@ -233,6 +241,96 @@
 
                         <Label Grid.Column="1"
                                Text="{Binding ProfileNotesPet}"
+                               VerticalOptions="Center"
+                               HorizontalTextAlignment="Start"
+                               MinimumWidthRequest="100"
+                               MaximumWidthRequest="250"/>
+
+                    </Grid>
+
+                </Border>
+
+                <Border StrokeThickness="1"
+                        Padding="15"
+                        Margin="0,5"
+                        Stroke="{AppThemeBinding Light=#D0D0D0, Dark=#404040}"
+                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+
+                    <Grid ColumnDefinitions="*,*">
+
+                        <Label Grid.Column="0"
+                               Text="Любимый сухой корм питомца:"
+                               VerticalOptions="Center"
+                               HorizontalTextAlignment="Start"
+                               MinimumWidthRequest="100"
+                               MaximumWidthRequest="250"/>
+
+                        <Label Grid.Column="1"
+                               Text="{Binding FavouriteDryFood}"
+                               VerticalOptions="Center"
+                               HorizontalTextAlignment="Start"
+                               MinimumWidthRequest="100"
+                               MaximumWidthRequest="250"/>
+
+                    </Grid>
+
+                </Border>
+
+                <Border StrokeThickness="1"
+                        Padding="15"
+                        Margin="0,5"
+                        Stroke="{AppThemeBinding Light=#D0D0D0, Dark=#404040}"
+                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+
+                    <Grid ColumnDefinitions="*,*">
+
+                        <Label Grid.Column="0"
+                               Text="Любимый влажный корм питомца:"
+                               VerticalOptions="Center"
+                               HorizontalTextAlignment="Start"
+                               MinimumWidthRequest="100"
+                               MaximumWidthRequest="250"/>
+
+                        <Label Grid.Column="1"
+                               Text="{Binding FavouriteDryFood}"
+                               VerticalOptions="Center"
+                               HorizontalTextAlignment="Start"
+                               MinimumWidthRequest="100"
+                               MaximumWidthRequest="250"/>
+
+                    </Grid>
+
+                </Border>
+
+                <Border StrokeThickness="1"
+                        Padding="15"
+                        Margin="0,5"
+                        Stroke="{AppThemeBinding Light=#D0D0D0, Dark=#404040}"
+                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+
+                    <Grid ColumnDefinitions="*,*">
+
+                        <Label Grid.Column="0"
+                               Text="Любимый влажный корм питомца:"
+                               VerticalOptions="Center"
+                               HorizontalTextAlignment="Start"
+                               MinimumWidthRequest="100"
+                               MaximumWidthRequest="250"/>
+
+                        <Label Grid.Column="1"
+                               Text="{Binding FavouriteDryFood}"
                                VerticalOptions="Center"
                                HorizontalTextAlignment="Start"
                                MinimumWidthRequest="100"

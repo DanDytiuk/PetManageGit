@@ -15,19 +15,19 @@ namespace PetManage.ViewModels
         #region Observable Property
 
         [ObservableProperty]
-        public partial FoodNamesPicker SelectedNameOfFood { get; set; }
+        public partial FoodNamesPicker? SelectedNameOfFood { get; set; }
 
         [ObservableProperty]
-        public partial FoodSeriesPicker SelectedFoodSeries { get; set; }
+        public partial FoodSeriesPicker? SelectedFoodSeries { get; set; }
 
         [ObservableProperty]
         public partial double SelectedWeight { get; set; }
 
         [ObservableProperty]
-        public partial string SelectedNotes { get; set; }
+        public partial string SelectedNotes { get; set; } = string.Empty;
 
         [ObservableProperty]
-        public partial TypeOfAppetite SelectedAppetite { get; set; }
+        public partial TypeOfAppetite? SelectedAppetite { get; set; }
 
         #endregion
 
@@ -79,7 +79,7 @@ namespace PetManage.ViewModels
         }
 
         // Called automatically by CommunityToolkit when SelectedNameOfFood changes
-        partial void OnSelectedNameOfFoodChanged(FoodNamesPicker value)
+        partial void OnSelectedNameOfFoodChanged(FoodNamesPicker? value)
         {
             if (value != null)
                 _ = LoadFoodSeriesAsync();
@@ -98,7 +98,13 @@ namespace PetManage.ViewModels
         [RelayCommand]
         private async Task SaveInfoFood()
         {
-            if (SelectedNameOfFood == null || SelectedFoodSeries == null || SelectedWeight <= 0 || SelectedAppetite == null)
+            var selectedNameOfFood = SelectedNameOfFood;
+            var selectedFoodSeries = SelectedFoodSeries;
+
+            if (selectedNameOfFood == null ||
+                selectedFoodSeries == null ||
+                SelectedWeight <= 0 ||
+                SelectedAppetite is not TypeOfAppetite appetite)
             {
                 await Shell.Current.DisplayAlertAsync("Error", "Please fill in all required fields.", "OK");
                 return;
@@ -107,11 +113,11 @@ namespace PetManage.ViewModels
             FoodModel food = new()
             {
                 PetID = 0,
-                FoodName = SelectedNameOfFood?.DisplayName ?? string.Empty,
-                FoodSeries = SelectedFoodSeries?.DisplayName ?? string.Empty,
+                FoodName = selectedNameOfFood.DisplayName,
+                FoodSeries = selectedFoodSeries.DisplayName,
                 Weight = SelectedWeight,
                 Notes = SelectedNotes,
-                Appetite = SelectedAppetite.ToString(),
+                Appetite = appetite.ToString(),
                 DateOfEat = DateTime.Now
             };
 

@@ -16,6 +16,9 @@ namespace PetManage.Models
         public double Weight { get; set; } = 0;
         public DateTime Birth { get; set; }
         public string Notes { get; set; } = string.Empty;
+        public string FavouriteDryFood { get; set; } = string.Empty;
+        public string FavouriteWetFood { get; set; } = string.Empty;
+        public string FavouriteLitter { get; set; } = string.Empty;
         public string LocalizationName { get; set; } = string.Empty;
 
         [Ignore]
