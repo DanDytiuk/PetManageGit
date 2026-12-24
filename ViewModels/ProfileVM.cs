@@ -36,6 +36,15 @@ namespace PetManage.ViewModels
         [ObservableProperty]
         public partial string ProfileNotesPet { get; set; } = string.Empty;
 
+        [ObservableProperty]
+        public partial string FavouriteDryFood { get; set; } = string.Empty;
+
+        [ObservableProperty]
+        public partial string FavouriteWetFood { get; set; } = string.Empty;
+
+        [ObservableProperty]
+        public partial string FavouriteLitter { get; set; } = string.Empty;
+
         public string BreedDisplayName => LocalizationManager.Instance[ProfileBreedPet];
         public string AnimalTypeDisplayName => LocalizationManager.Instance[ProfileTypeOfPet];
         public string GenderDisplayName => LocalizationManager.Instance[ProfileGenderPet];
@@ -131,7 +140,7 @@ namespace PetManage.ViewModels
                 return;
             }
 
-            string request = await Shell.Current.DisplayActionSheet("Зміна даних", "Відміна", null, "Ім'я", "День народження", "Порода", "Тип пітомця", "Стать улюбленця", "Вага", "Замітки");
+            string request = await Shell.Current.DisplayActionSheetAsync("Зміна даних", "Відміна", null, "Ім'я", "День народження", "Порода", "Тип пітомця", "Стать улюбленця", "Вага", "Замітки");
 
             if (string.IsNullOrEmpty(request) || request == "Відміна")
                 return;

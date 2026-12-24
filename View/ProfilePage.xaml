@@ -82,12 +82,20 @@
                     
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                                Text="День рождения :"
-                                VerticalOptions="Center"
-                                HorizontalTextAlignment="Start"
-                                MinimumWidthRequest="100"
-                                MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+
+                            <Image Source="icon_birthday.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="День рождения:"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                Text="{Binding ProfileBirthPet, StringFormat='{0:dd.MM.yyyy}'}"
@@ -112,12 +120,20 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                               Text="Порода: "
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+
+                            <Image Source="icon_breed.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Порода:"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                Text="{Binding BreedDisplayName}"
@@ -142,12 +158,20 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                               Text="Тип питомца: "
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                       Spacing="8"
+                       VerticalOptions="Center">
+
+                            <Image Source="icon_typepet.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Тип питомца:"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                Text="{Binding AnimalTypeDisplayName}"
@@ -172,12 +196,20 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                               Text="Пол питомца:"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+
+                            <Image Source="icon_breed.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Тип питомца:"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                 Text="{Binding GenderDisplayName}"
@@ -202,12 +234,20 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                               Text="Вес питомца (г):"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+
+                            <Image Source="icon_weight.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Вес питомца (г):"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                Text="{Binding ProfileWeightPet}"
@@ -232,12 +272,21 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                               Text="Заметки о питомце:"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+
+                            <Image Source="icon_notes.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Заметки:"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                Text="{Binding ProfileNotesPet}"
@@ -262,12 +311,20 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                               Text="Любимый сухой корм питомца:"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+
+                            <Image Source="icon_dry_food.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Любимый сухой корм питомца:"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                Text="{Binding FavouriteDryFood}"
@@ -292,12 +349,20 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                               Text="Любимый влажный корм питомца:"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+
+                            <Image Source="icon_wet_food.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Любимый влажный корм питомца:"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
                                Text="{Binding FavouriteDryFood}"
@@ -322,15 +387,23 @@
 
                     <Grid ColumnDefinitions="*,*">
 
-                        <Label Grid.Column="0"
-                               Text="Любимый влажный корм питомца:"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                        <HorizontalStackLayout Grid.Column="0"
+                                               Spacing="8"
+                                               VerticalOptions="Center">
+
+                            <Image Source="icon_cat_litter.png"
+                                   WidthRequest="20"
+                                   HeightRequest="20"
+                                   VerticalOptions="Center"/>
+
+                            <Label Text="Любимый наполнитель питомца:"
+                                   VerticalOptions="Center"
+                                   HorizontalTextAlignment="Start"/>
+
+                        </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
-                               Text="{Binding FavouriteDryFood}"
+                               Text="{Binding FavouriteLitter}"
                                VerticalOptions="Center"
                                HorizontalTextAlignment="Start"
                                MinimumWidthRequest="100"

@@ -35,6 +35,15 @@ public partial class AddNewProfilePageVM : ObservableObject
 
     [ObservableProperty]
     public partial string NotesPet { get; set; } = string.Empty;
+    
+    [ObservableProperty]
+    public partial string FavouriteDryFood { get; set; } = string.Empty;
+
+    [ObservableProperty]
+    public partial string FavouriteWetFood { get; set; } = string.Empty;
+
+    [ObservableProperty]
+    public partial string FavouriteLitter { get; set; } = string.Empty;
 
     public DateTime MinDate { get; } = new DateTime(2010, 1, 1);
     public DateTime MaxDate { get; } = new DateTime(2099, 12, 31);
@@ -140,7 +149,7 @@ public partial class AddNewProfilePageVM : ObservableObject
     }
 
     [RelayCommand]
-    private async Task SaveNewProfile()
+    private async  Task SaveNewProfile()
     {
         if (NewWeightPet < 0)
         {
@@ -157,7 +166,10 @@ public partial class AddNewProfilePageVM : ObservableObject
                 Gender = NewGenderPet?.LocalizationKey ?? string.Empty,
                 Weight = NewWeightPet,
                 Birth = NewBirthPet,
-                Notes = NotesPet ?? string.Empty
+                Notes = NotesPet ?? string.Empty,
+                FavouriteDryFood = FavouriteDryFood ?? string.Empty,
+                FavouriteWetFood = FavouriteWetFood ?? string.Empty,
+                FavouriteLitter = FavouriteLitter ?? string.Empty
             };
 
             await _database.SaveProfileAsync(profile);
