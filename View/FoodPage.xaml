@@ -69,7 +69,7 @@
 
                                <VerticalStackLayout>
 
-                                   <Label Text="{Binding FoodName, StringFormat='Название корма: {0}'}"/>
+                                   <Label Text="{Binding FoodSeries, StringFormat='Название корма: {0}'}"/>
                                         
                                    <Label Text="{Binding Weight, StringFormat='Вес: {0} г'}"/>
 

@@ -54,18 +54,22 @@
                                    HeightRequest="20"
                                    VerticalOptions="Center"/>
 
-                            <Label Text="Имя питомца :"
+                            <Label Text="Имя питомца:"
                                    VerticalOptions="Center"
                                    HorizontalTextAlignment="Start"/>
                             
                         </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
-                                Text="{Binding ProfileNamePet}"
-                                VerticalOptions="Center"
-                                HorizontalTextAlignment="Start"
-                                MinimumWidthRequest="100"
-                                MaximumWidthRequest="250"/>
+                               Text="{Binding ProfileNamePet}">
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding ProfileNamePet}" 
+                                             Value="">
+                                    <Setter Property="Text" Value="Имя отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
 
                     </Grid>
                 </Border>
@@ -98,11 +102,16 @@
                         </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
-                               Text="{Binding ProfileBirthPet, StringFormat='{0:dd.MM.yyyy}'}"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                               Text="{Binding ProfileBirthPet, StringFormat='{0:dd.MM.yyyy}'}">
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding ProfileBirthPet, StringFormat='{0:dd.MM.yyyy}'}" 
+                                             Value="01.01.0001">
+                                    <Setter Property="Text" Value="Дата отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
+
 
                     </Grid>
                     
@@ -136,11 +145,15 @@
                         </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
-                               Text="{Binding BreedDisplayName}"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                               Text="{Binding BreedDisplayName}">
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding BreedDisplayName}" 
+                                             Value="">
+                                    <Setter Property="Text" Value="Информация отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
 
                     </Grid>
 
@@ -180,6 +193,17 @@
                                MinimumWidthRequest="100"
                                MaximumWidthRequest="250"/>
 
+                        <Label Grid.Column="1"
+                               Text="{Binding AnimalTypeDisplayName}">
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding AnimalTypeDisplayName}" 
+                                             Value="">
+                                    <Setter Property="Text" Value="Информация отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
+
                     </Grid>
 
                 </Border>
@@ -200,23 +224,27 @@
                                                Spacing="8"
                                                VerticalOptions="Center">
 
-                            <Image Source="icon_breed.png"
+                            <Image Source="icon_male_female.png"
                                    WidthRequest="20"
                                    HeightRequest="20"
                                    VerticalOptions="Center"/>
 
-                            <Label Text="Тип питомца:"
+                            <Label Text="Пол питомца:"
                                    VerticalOptions="Center"
                                    HorizontalTextAlignment="Start"/>
 
                         </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
-                                Text="{Binding GenderDisplayName}"
-                                VerticalOptions="Center"
-                                HorizontalTextAlignment="Start"
-                                MinimumWidthRequest="100"
-                                MaximumWidthRequest="250"/>
+                               Text="{Binding GenderDisplayName}">
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding GenderDisplayName}" 
+                                             Value="">
+                                    <Setter Property="Text" Value="Информация отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
 
                     </Grid>
 
@@ -250,11 +278,15 @@
                         </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
-                               Text="{Binding ProfileWeightPet}"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                               Text="{Binding ProfileWeightPet}">
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding ProfileWeightPet}" 
+                                             Value="0">
+                                    <Setter Property="Text" Value="Информация отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
 
                     </Grid>
 
@@ -289,11 +321,15 @@
                         </HorizontalStackLayout>
 
                         <Label Grid.Column="1"
-                               Text="{Binding ProfileNotesPet}"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                               Text="{Binding ProfileNotesPet}">
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding ProfileNotesPet}" 
+                                             Value="">
+                                    <Setter Property="Text" Value="Информация отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
 
                     </Grid>
 
@@ -309,32 +345,45 @@
                         <RoundRectangle CornerRadius="12"/>
                     </Border.StrokeShape>
 
-                    <Grid ColumnDefinitions="*,*">
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
 
-                        <HorizontalStackLayout Grid.Column="0"
-                                               Spacing="8"
-                                               VerticalOptions="Center">
+                        <Grid Grid.Column="0"
+                               ColumnDefinitions="Auto,*"
+                               ColumnSpacing="8"
+                               VerticalOptions="Center">
 
-                            <Image Source="icon_dry_food.png"
+                            <Image Grid.Column="0"
+                                   Source="icon_dry_food.png"
                                    WidthRequest="20"
                                    HeightRequest="20"
                                    VerticalOptions="Center"/>
 
-                            <Label Text="Любимый сухой корм питомца:"
+                            <Label Grid.Column="1"
+                                   Text="Любимый сухой корм питомца:"
+                                   LineBreakMode="WordWrap"
                                    VerticalOptions="Center"
                                    HorizontalTextAlignment="Start"/>
 
-                        </HorizontalStackLayout>
+                        </Grid>
 
                         <Label Grid.Column="1"
                                Text="{Binding FavouriteDryFood}"
+                               LineBreakMode="WordWrap"
                                VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                               HorizontalTextAlignment="End">
+                            
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                             Binding="{Binding FavouriteDryFood}" 
+                             Value="">
+                                    <Setter Property="Text" Value="Информация отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                            
+                        </Label>
 
                     </Grid>
-
+                    
                 </Border>
 
                 <Border StrokeThickness="1"
@@ -347,32 +396,45 @@
                         <RoundRectangle CornerRadius="12"/>
                     </Border.StrokeShape>
 
-                    <Grid ColumnDefinitions="*,*">
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
 
-                        <HorizontalStackLayout Grid.Column="0"
-                                               Spacing="8"
-                                               VerticalOptions="Center">
+                        <Grid Grid.Column="0"
+                              ColumnDefinitions="Auto,*"
+                              ColumnSpacing="8"
+                              VerticalOptions="Center">
 
-                            <Image Source="icon_wet_food.png"
+                            <Image Grid.Column="0"
+                                   Source="icon_wet_food.png"
                                    WidthRequest="20"
                                    HeightRequest="20"
                                    VerticalOptions="Center"/>
 
-                            <Label Text="Любимый влажный корм питомца:"
+                            <Label Grid.Column="1"
+                                   Text="Любимый влажный корм питомца:"
+                                   LineBreakMode="WordWrap"
                                    VerticalOptions="Center"
                                    HorizontalTextAlignment="Start"/>
 
-                        </HorizontalStackLayout>
+                        </Grid>
 
                         <Label Grid.Column="1"
-                               Text="{Binding FavouriteDryFood}"
+                               Text="{Binding FavouriteWetFood}"
+                               LineBreakMode="WordWrap"
                                VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                               HorizontalTextAlignment="End">
+                            
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding FavouriteWetFood}" 
+                                             Value="">
+                                    <Setter Property="Text" Value="Информация отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                            
+                        </Label>
 
                     </Grid>
-
+                    
                 </Border>
 
                 <Border StrokeThickness="1"
@@ -385,29 +447,42 @@
                         <RoundRectangle CornerRadius="12"/>
                     </Border.StrokeShape>
 
-                    <Grid ColumnDefinitions="*,*">
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
 
-                        <HorizontalStackLayout Grid.Column="0"
-                                               Spacing="8"
-                                               VerticalOptions="Center">
+                        <Grid Grid.Column="0"
+                              ColumnDefinitions="Auto,*"
+                              ColumnSpacing="8"
+                              VerticalOptions="Center">
 
-                            <Image Source="icon_cat_litter.png"
+                            <Image Grid.Column="0"
+                                   Source="icon_cat_litter.png"
                                    WidthRequest="20"
                                    HeightRequest="20"
                                    VerticalOptions="Center"/>
 
-                            <Label Text="Любимый наполнитель питомца:"
+                            <Label Grid.Column="1"
+                                   Text="Любимый наполнитель питомца:"
+                                   LineBreakMode="WordWrap"
                                    VerticalOptions="Center"
                                    HorizontalTextAlignment="Start"/>
 
-                        </HorizontalStackLayout>
+                        </Grid>
 
                         <Label Grid.Column="1"
                                Text="{Binding FavouriteLitter}"
+                               LineBreakMode="WordWrap"
                                VerticalOptions="Center"
-                               HorizontalTextAlignment="Start"
-                               MinimumWidthRequest="100"
-                               MaximumWidthRequest="250"/>
+                               HorizontalTextAlignment="End">
+                            
+                            <Label.Triggers>
+                                <DataTrigger TargetType="Label" 
+                                             Binding="{Binding FavouriteLitter}" 
+                                             Value="">
+                                    <Setter Property="Text" Value="Информация отсутствует" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                            
+                        </Label>
 
                     </Grid>
 

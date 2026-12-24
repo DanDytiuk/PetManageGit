@@ -257,9 +257,6 @@ namespace PetManage.ViewModels
                 CreateLanguage("en"),
                 CreateLanguage("ru"),
                 CreateLanguage("uk"),
-                CreateLanguage("es"),
-                CreateLanguage("fr"),
-                CreateLanguage("de")
             };
 
 

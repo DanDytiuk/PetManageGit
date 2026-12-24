@@ -18,6 +18,9 @@ namespace PetManage.ViewModels
         public partial string FoodName { get; set; } = string.Empty;
 
         [ObservableProperty]
+        public partial string FoodSeries { get; set; } = string.Empty;
+
+        [ObservableProperty]
         public partial string TypeOfFood { get; set; } = string.Empty;
 
         [ObservableProperty]

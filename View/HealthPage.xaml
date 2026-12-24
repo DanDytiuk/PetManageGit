@@ -38,10 +38,10 @@
                          Spacing="20">
 
                 <Border StrokeThickness="1"
-                Padding="15"
-                Margin="0,5"
-                Stroke="{AppThemeBinding Light=#D0D0D0, Dark=#404040}"
-                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}">
+                        Padding="15"
+                        Margin="0,5"
+                        Stroke="{AppThemeBinding Light=#D0D0D0, Dark=#404040}"
+                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}">
 
                     <Border.StrokeShape>
                         <RoundRectangle CornerRadius="12" />
@@ -55,6 +55,36 @@
                                HorizontalTextAlignment="Center"/>
 
                     </VerticalStackLayout>
+
+                </Border>
+
+                <Border StrokeThickness="1"
+                        Padding="5"
+                        Margin="0,0"
+                        Stroke="{AppThemeBinding Light=#D0D0D0, Dark=#404040}"
+                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+
+                    <Grid ColumnDefinitions="*,Auto">
+
+                        <Label Grid.Column="0"
+                               Text="Фильтры"
+                               VerticalOptions="Center"
+                               HorizontalTextAlignment="Start"
+                               MinimumWidthRequest="50"
+                               MaximumWidthRequest="250"/>
+
+                        <Button Grid.Column="1"
+                                ImageSource="icon_filter.png"
+                                VerticalOptions="Center"
+                                MinimumWidthRequest="50"
+                                MaximumWidthRequest="50"
+                                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"/>
+
+                    </Grid>
 
                 </Border>
 

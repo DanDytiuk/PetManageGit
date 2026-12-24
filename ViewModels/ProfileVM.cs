@@ -76,18 +76,15 @@ namespace PetManage.ViewModels
                 ProfileWeightPet = profile.Weight;
                 ProfileBirthPet = profile.Birth;
                 ProfileNotesPet = profile.Notes;
+                FavouriteDryFood = profile.FavouriteDryFood;
+                FavouriteWetFood = profile.FavouriteWetFood;
+                FavouriteLitter = profile.FavouriteLitter;
+
                 OnPropertyChanged(nameof(BreedDisplayName));
                 OnPropertyChanged(nameof(AnimalTypeDisplayName));
                 OnPropertyChanged(nameof(GenderDisplayName));
             }
 
-        }
-
-        
-
-        private async Task DeleteProfileAsync()
-        {
-            
         }
         
         #endregion

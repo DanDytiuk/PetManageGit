@@ -66,6 +66,19 @@ namespace PetManage.ViewModels
             }
         }
 
+        [RelayCommand]
+        public async Task FilterHealth()
+        {
+            var healthList = await _database.GetHealthAsync();
+
+            if (healthList == null)
+            {
+                await Shell.Current.DisplayAlertAsync("Помилка", "Немає даних про здоров'я", "OK");
+                return;
+            }
+
+        }
+
         #endregion
 
         #region Constructor

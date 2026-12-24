@@ -28,6 +28,8 @@ namespace PetManage.ViewModels
 
         [ObservableProperty]
         public partial TypeOfAppetite? SelectedAppetite { get; set; }
+        [ObservableProperty]
+        public partial string TypeOfFood { get; set; }
 
         #endregion
 

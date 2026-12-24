@@ -227,7 +227,7 @@
                     <Grid ColumnDefinitions="*,Auto">
 
                         <Label Grid.Column="0"
-                               Text="Выберите тип питомца"
+                               Text="Любимый влажный корм питомца"
                                VerticalOptions="Center"
                                HorizontalTextAlignment="Start"
                                MinimumWidthRequest="100"
@@ -236,7 +236,7 @@
                         <Picker Grid.Column="1"
                                 ItemsSource="{Binding AnimalTypes}"
                                 ItemDisplayBinding="{Binding DisplayName}"
-                                SelectedItem="{Binding NewAnimalPet}"
+                                SelectedItem="{Binding FavouriteWetFood}"
                                 MinimumWidthRequest="150"
                                 MaximumWidthRequest="250"/>
 
@@ -257,7 +257,7 @@
                     <Grid ColumnDefinitions="*,Auto">
 
                         <Label Grid.Column="0"
-                               Text="Выберите тип питомца"
+                               Text="Любимый сухой корм питомца"
                                VerticalOptions="Center"
                                HorizontalTextAlignment="Start"
                                MinimumWidthRequest="100"
@@ -266,7 +266,7 @@
                         <Picker Grid.Column="1"
                                 ItemsSource="{Binding AnimalTypes}"
                                 ItemDisplayBinding="{Binding DisplayName}"
-                                SelectedItem="{Binding NewAnimalPet}"
+                                SelectedItem="{Binding FavouriteDryFood}"
                                 MinimumWidthRequest="150"
                                 MaximumWidthRequest="250"/>
 
@@ -287,7 +287,7 @@
                     <Grid ColumnDefinitions="*,Auto">
 
                         <Label Grid.Column="0"
-                               Text="Выберите тип питомца"
+                               Text="Любимый наполнитель"
                                VerticalOptions="Center"
                                HorizontalTextAlignment="Start"
                                MinimumWidthRequest="100"
@@ -296,7 +296,7 @@
                         <Picker Grid.Column="1"
                                 ItemsSource="{Binding AnimalTypes}"
                                 ItemDisplayBinding="{Binding DisplayName}"
-                                SelectedItem="{Binding NewAnimalPet}"
+                                SelectedItem="{Binding FavouriteLitter}"
                                 MinimumWidthRequest="150"
                                 MaximumWidthRequest="250"/>
 

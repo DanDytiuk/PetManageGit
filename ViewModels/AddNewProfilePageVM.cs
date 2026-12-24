@@ -149,7 +149,7 @@ public partial class AddNewProfilePageVM : ObservableObject
     }
 
     [RelayCommand]
-    private async  Task SaveNewProfile()
+    private async Task SaveNewProfile()
     {
         if (NewWeightPet < 0)
         {
@@ -174,7 +174,6 @@ public partial class AddNewProfilePageVM : ObservableObject
 
             await _database.SaveProfileAsync(profile);
         } 
-        
         
     }
 

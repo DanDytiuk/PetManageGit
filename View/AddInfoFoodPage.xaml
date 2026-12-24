@@ -52,7 +52,7 @@
                     <Grid ColumnDefinitions="*,Auto">
 
                         <Label Grid.Column="0"
-                               Text="Наименование серии корма"
+                               Text="Наименование корма"
                                VerticalOptions="Center"
                                HorizontalTextAlignment="Start"
                                MinimumWidthRequest="100"
