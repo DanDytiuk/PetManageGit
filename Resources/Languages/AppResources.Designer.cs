@@ -2412,9 +2412,9 @@ namespace PetManage.Resources.Languages {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Saluki .
         /// </summary>
-        public static string Breed_Saluki {
+        public static string Breed_Saluki1 {
             get {
-                return ResourceManager.GetString("Breed_Saluki", resourceCulture);
+                return ResourceManager.GetString("Breed_Saluki1", resourceCulture);
             }
         }
         

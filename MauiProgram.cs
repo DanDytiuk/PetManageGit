@@ -1,7 +1,8 @@
-﻿using Microsoft.Extensions.Logging;
-using PetManage.ViewModels;
+﻿using CommunityToolkit.Maui;
+using Microsoft.Extensions.Logging;
 using PetManage.Services;
 using PetManage.View;
+using PetManage.ViewModels;
 using Plugin.LocalNotification;
 
 namespace PetManage
@@ -13,6 +14,7 @@ namespace PetManage
             var builder = MauiApp.CreateBuilder();
             builder
                 .UseMauiApp<App>()
+                .UseMauiCommunityToolkit()
                 .UseLocalNotification()
                 .ConfigureFonts(fonts =>
                 {

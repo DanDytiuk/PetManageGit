@@ -607,20 +607,491 @@
   <data name="Breed_Beauceron" xml:space="preserve">
     <value>Босерон</value>
   </data>
+  <data name="Breed_BostonTerrier" xml:space="preserve">
+    <value>Бостон тер'єр</value>
+  </data>
+  <data name="Breed_BretonEpagnole" xml:space="preserve">
+    <value>Бретонський епаньоль</value>
+  </data>
+  <data name="Breed_Briard" xml:space="preserve">
+    <value>Бріар</value>
+  </data>
+  <data name="Breed_BrusselsGriffon" xml:space="preserve">
+    <value>Брюссельський гриффон</value>
+  </data>
+  <data name="Breed_BullyKutta" xml:space="preserve">
+    <value>Буллі Кутта</value>
+  </data>
+  <data name="Breed_Bullmastiff" xml:space="preserve">
+    <value>Бульмастіф</value>
+  </data>
+  <data name="Breed_BullTerrier" xml:space="preserve">
+    <value>Бультер'єр</value>
+  </data>
+  <data name="Breed_MiniatureBullTerrier" xml:space="preserve">
+    <value>Бультер'єр мініатюрний</value>
+  </data>
+  <data name="Breed_BuryatMongolianWolfhound" xml:space="preserve">
+    <value>Бурят-монгольський вовкодав</value>
+  </data>
+  <data name="Breed_VendeenBassetGriffon" xml:space="preserve">
+    <value>Вандейський бассет-гриффон</value>
+  </data>
+  <data name="Breed_Weimaraner" xml:space="preserve">
+    <value>Веймаранер</value>
+  </data>
+  <data name="Breed_WelshCorgiCardigan" xml:space="preserve">
+    <value>Вельш корги кардиган</value>
+  </data>
+  <data name="Breed_PembrokeWelshCorgi" xml:space="preserve">
+    <value>Вельш корги пемброк</value>
+  </data>
+  <data name="Breed_WelshSpringerSpaniel" xml:space="preserve">
+    <value>Велш спрингер-спанієль</value>
+  </data>
+  <data name="Breed_WelshTerrier" xml:space="preserve">
+    <value>Вельштер'єр</value>
+  </data>
+  <data name="Breed_HungarianGreyhound" xml:space="preserve">
+    <value>Угорський хорт</value>
+  </data>
+  <data name="Breed_HungarianVizsla" xml:space="preserve">
+    <value>Угорська вижла</value>
+  </data>
+  <data name="Breed_WestGighlandTerrier" xml:space="preserve">
+    <value>Вест хайленд тер'єр</value>
+  </data>
+  <data name="Breed_WolfDog" xml:space="preserve">
+    <value>Вовкособ</value>
+  </data>
+  <data name="Breed_EastEuropeanShepherd" xml:space="preserve">
+    <value>Східноєвропейська вівчарка</value>
+  </data>
+  <data name="Breed_EastSiberianLaika" xml:space="preserve">
+    <value>Східносибірська лайка</value>
+  </data>
+  <data name="Breed_HavaneseBichon" xml:space="preserve">
+    <value>Гаванський бішон</value>
+  </data>
+  <data name="Breed_Gampr" xml:space="preserve">
+    <value>Гампр</value>
+  </data>
+  <data name="Breed_SmoothFoxTerrier" xml:space="preserve">
+    <value>Гладкошерстий фокстер'єр</value>
+  </data>
+  <data name="Breed_Greyhound" xml:space="preserve">
+    <value>Грейхаунд</value>
+  </data>
+  <data name="Breed_GriffonKortalsa" xml:space="preserve">
+    <value>Гріффон Кортальса</value>
+  </data>
+  <data name="Breed_Dalmatian" xml:space="preserve">
+    <value>Далматін</value>
+  </data>
+  <data name="Breed_DandieDinmontTerrier" xml:space="preserve">
+    <value>Денді індинмонт тер'єр</value>
+  </data>
+  <data name="Breed_JackRussellTerrier" xml:space="preserve">
+    <value>Джек-ра́ссел-тер'є́р</value>
+  </data>
+  <data name="Breed_Doberman" xml:space="preserve">
+    <value>Доберман</value>
+  </data>
+  <data name="Breed_Drathaar" xml:space="preserve">
+    <value>Дратхаар</value>
+  </data>
+  <data name="Breed_Euraiser" xml:space="preserve">
+    <value>Євразієр</value>
+  </data>
+  <data name="Breed_WestSiberianLaika" xml:space="preserve">
+    <value>Західносибірська лайка</value>
+  </data>
+  <data name="Breed_GoldenRetriever" xml:space="preserve">
+    <value>Золотистий ретрівер</value>
+  </data>
+  <data name="Breed_IrishWaterSpaniel" xml:space="preserve">
+    <value>Ірландський водяний спанієль</value>
+  </data>
+  <data name="Breed_IrishWolfhound" xml:space="preserve">
+    <value>Ірландський вовкодав</value>
+  </data>
+  <data name="Breed_IrishRedSetter" xml:space="preserve">
+    <value>Ірландський червоний сетер</value>
+  </data>
+  <data name="Breed_IrishSoftCoatedWheatenTerrier" xml:space="preserve">
+    <value>Ірландський м'якошерстий пшеничний тер'єр</value>
+  </data>
+  <data name="Breed_IrishTerrier" xml:space="preserve">
+    <value>Ірландський тер'єр</value>
+  </data>
+  <data name="Breed_IrishGlenOfImaalTerrier" xml:space="preserve">
+    <value>Ірландський Глен-оф-Імааль тер'єр</value>
+  </data>
+  <data name="Breed_IcelandicDog" xml:space="preserve">
+    <value>Ісландський собака</value>
+  </data>
+  <data name="Breed_SpanishMastiff" xml:space="preserve">
+    <value>Іспанський мастиф</value>
+  </data>
+  <data name="Breed_YorkshireTerrier" xml:space="preserve">
+    <value>Йоркширський тер'єр</value>
+  </data>
+  <data name="Breed_Cadebo" xml:space="preserve">
+    <value>Ка-де-бо</value>
+  </data>
+  <data name="Breed_CavalierKingCharlesSpaniel" xml:space="preserve">
+    <value>Кавалер кінг чарльз спанієль</value>
+  </data>
+  <data name="Breed_CaucasianShepherd" xml:space="preserve">
+    <value>Кавказька вівчарка</value>
+  </data>
+  <data name="Breed_DogoCanario" xml:space="preserve">
+    <value>Канарський дог</value>
+  </data>
+  <data name="Breed_CaneCorso" xml:space="preserve">
+    <value>Кане корсо</value>
+  </data>
+  <data name="Breed_KarelianBearDog" xml:space="preserve">
+    <value>Карельський ведмежий собака</value>
+  </data>
+  <data name="Breed_MiniaturePinscher" xml:space="preserve">
+    <value>Карликовий пінчер</value>
+  </data>
+  <data name="Breed_Keeshond" xml:space="preserve">
+    <value>Кеєсхонд</value>
+  </data>
+  <data name="Breed_CairnTerrier" xml:space="preserve">
+    <value>Керн тер'єр</value>
+  </data>
+  <data name="Breed_KerryBlueTerrier" xml:space="preserve">
+    <value>Керрі блю тер'єр</value>
+  </data>
+  <data name="Breed_ChineseCrestedDog" xml:space="preserve">
+    <value>Китайський чубатий собака</value>
+  </data>
+  <data name="Breed_ClumberSpaniel" xml:space="preserve">
+    <value>Кламбер спанієль</value>
+  </data>
+  <data name="Breed_Collie" xml:space="preserve">
+    <value>Коллі</value>
+  </data>
+  <data name="Breed_Commons" xml:space="preserve">
+    <value>Комондор</value>
+  </data>
+  <data name="Breed_CotonDeTulear" xml:space="preserve">
+    <value>Котон де Тулеар</value>
+  </data>
+  <data name="Breed_Kuvasz" xml:space="preserve">
+    <value>Кувас</value>
+  </data>
+  <data name="Breed_Kurzhaar" xml:space="preserve">
+    <value>Курцхаар</value>
+  </data>
+  <data name="Breed_CurlyCoatedRetriever" xml:space="preserve">
+    <value>Курчавошерстий ретрівер</value>
+  </data>
+  <data name="Breed_LabradorRetriever" xml:space="preserve">
+    <value>Лабрадор ретрівер</value>
+  </data>
+  <data name="Breed_Labradoodle" xml:space="preserve">
+    <value>Лабрадудль</value>
+  </data>
+  <data name="Breed_Langhaar" xml:space="preserve">
+    <value>Лангхаар</value>
+  </data>
+  <data name="Breed_Landseer" xml:space="preserve">
+    <value>Ландсір</value>
+  </data>
+  <data name="Breed_ItalianGreyhound" xml:space="preserve">
+    <value>Левретка</value>
+  </data>
+  <data name="Breed_LakelandTerrier" xml:space="preserve">
+    <value>Лейкленд тер'єр</value>
+  </data>
+  <data name="Breed_Leonberger" xml:space="preserve">
+    <value>Леонбергер</value>
+  </data>
+  <data name="Breed_Louchen" xml:space="preserve">
+    <value>Лоучен</value>
+  </data>
+  <data name="Breed_LhasaApso" xml:space="preserve">
+    <value>Лхаський апсо</value>
+  </data>
+  <data name="Breed_Maltese" xml:space="preserve">
+    <value>Мальтезе</value>
+  </data>
+  <data name="Breed_Maltipu" xml:space="preserve">
+    <value>Мальтіпу</value>
+  </data>
+  <data name="Breed_ManchesterTerrier" xml:space="preserve">
+    <value>Манчестерський тер'єр</value>
+  </data>
+  <data name="Breed_Mastiff" xml:space="preserve">
+    <value>Мастіф</value>
+  </data>
+  <data name="Breed_MexicanHairlessDog" xml:space="preserve">
+    <value>Мексиканська гола собака</value>
+  </data>
+  <data name="Breed_MittelSchnauzer" xml:space="preserve">
+    <value>Міттельшнауцер</value>
+  </data>
   <data name="Breed_Pug" type="System.Resources.ResXNullRef, System.Windows.Forms">
     <value />
+  </data>
+  <data name="Breed_MoscowWatchDog" xml:space="preserve">
+    <value>Московська сторожова</value>
+  </data>
+  <data name="Breed_NeapolitainMastiff" xml:space="preserve">
+    <value>Неаполітанський мастиф</value>
+  </data>
+  <data name="Breed_GermanShepherd" xml:space="preserve">
+    <value>Німецька вівчарка</value>
+  </data>
+  <data name="Breed_GreatDane" xml:space="preserve">
+    <value>Німецький дог</value>
+  </data>
+  <data name="Breed_GermanPinscher" xml:space="preserve">
+    <value>Німецький пінчер</value>
+  </data>
+  <data name="Breed_GriffonDeNivernaise" xml:space="preserve">
+    <value>Нівернезький гриффон</value>
+  </data>
+  <data name="Breed_NovaScotiaDuckRetriever" xml:space="preserve">
+    <value>Новошотландський качиний ретрівер</value>
+  </data>
+  <data name="Breed_NorwegianBuhund" xml:space="preserve">
+    <value>Норвезький бухунд</value>
+  </data>
+  <data name="Breed_NorwegianElkhound" xml:space="preserve">
+    <value>Норвезький елкхаунд</value>
+  </data>
+  <data name="Breed_NorfolkTerrier" xml:space="preserve">
+    <value>Норфолк тер'єр</value>
+  </data>
+  <data name="Breed_Newfoundland" xml:space="preserve">
+    <value>Ньюфаундленд</value>
+  </data>
+  <data name="Breed_Otterhound" xml:space="preserve">
+    <value>Відтерхаунд</value>
+  </data>
+  <data name="Breed_Pig" xml:space="preserve">
+    <value>Пагль</value>
+  </data>
+  <data name="Breed_Papillon" xml:space="preserve">
+    <value>Папійон</value>
+  </data>
+  <data name="Breed_ParsonRussellTerrier" xml:space="preserve">
+    <value>Парсон-рассел-тер'єр</value>
+  </data>
+  <data name="Breed_Pekingese" xml:space="preserve">
+    <value>Пекінес</value>
+  </data>
+  <data name="Breed_PeruvianHairlessDog" xml:space="preserve">
+    <value>Перуанський голий собака</value>
+  </data>
+  <data name="Breed_PyreneanShepherd" xml:space="preserve">
+    <value>Піренейська вівчарка</value>
   </data>
   <data name="Breed_PyreneanMastiff" type="System.Resources.ResXNullRef, System.Windows.Forms">
     <value />
   </data>
+  <data name="Breed_IbizanHound" xml:space="preserve">
+    <value>Поденко ібіценко</value>
+  </data>
+  <data name="Breed_PolishLowlandSheepDog" xml:space="preserve">
+    <value>Польська низинна вівчарка</value>
+  </data>
+  <data name="Breed_PolishPodgalianShepherdDog" xml:space="preserve">
+    <value>Польська підгалянська вівчарка</value>
+  </data>
+  <data name="Breed_PomeranianSpitz" xml:space="preserve">
+    <value>Померанський шпіц</value>
+  </data>
+  <data name="Breed_PortugueseWaterDog" xml:space="preserve">
+    <value>Португальська водяна собака</value>
+  </data>
+  <data name="Breed_PragueKnight" xml:space="preserve">
+    <value>Празький щурик</value>
+  </data>
+  <data name="Breed_Poodle" xml:space="preserve">
+    <value>Пудель</value>
+  </data>
+  <data name="Breed_Puli" xml:space="preserve">
+    <value>Угорський водяний собака</value>
+  </data>
+  <data name="Breed_RafeiraDoAlentejo" xml:space="preserve">
+    <value>Рафейру ду Алентежу</value>
+  </data>
   <data name="Breed_Riesenschnauzer" type="System.Resources.ResXNullRef, System.Windows.Forms">
     <value />
+  </data>
+  <data name="Breed_RhodesianRidgeback" xml:space="preserve">
+    <value>Родезійський ріджбек</value>
+  </data>
+  <data name="Breed_Rottweiler" xml:space="preserve">
+    <value>Ротвейлер</value>
+  </data>
+  <data name="Breed_RussianToy" xml:space="preserve">
+    <value>Російський тієї </value>
+  </data>
+  <data name="Breed_BlackRussianTerrier" xml:space="preserve">
+    <value>Російський чорний тер'єр</value>
+  </data>
+  <data name="Breed_RussianEuropeanLaika" xml:space="preserve">
+    <value>Російсько-європейська лайка</value>
+  </data>
+  <data name="Breed_RatTerrier" xml:space="preserve">
+    <value>Рет тер'єр</value>
+  </data>
+  <data name="Breed_Saluki1" xml:space="preserve">
+    <value>Салюки</value>
+  </data>
+  <data name="Breed_Samoyed" xml:space="preserve">
+    <value>Самоїд</value>
+  </data>
+  <data name="Breed_SussexSpaniel" xml:space="preserve">
+    <value>Сассекс-спанієль</value>
+  </data>
+  <data name="Breed_SaintBernard" xml:space="preserve">
+    <value>Сенбернар</value>
+  </data>
+  <data name="Breed_ShibaInu" xml:space="preserve">
+    <value>Сіба Іну</value>
+  </data>
+  <data name="Breed_SealyhamTerrier" xml:space="preserve">
+    <value>Сіліхем-тер'єр</value>
+  </data>
+  <data name="Breed_SkyeTerrier" xml:space="preserve">
+    <value>Скай тер'єр</value>
+  </data>
+  <data name="Breed_ScotchTerrier" xml:space="preserve">
+    <value>Скотч-тер'єр</value>
+  </data>
+  <data name="Breed_SlovakWatchman" xml:space="preserve">
+    <value>Словацький чувач</value>
+  </data>
+  <data name="Breed_Slugi" xml:space="preserve">
+    <value>Слюги</value>
+  </data>
+  <data name="Breed_CentralAsianShepherdDog" xml:space="preserve">
+    <value>Середньоазіатська вівчарка</value>
+  </data>
+  <data name="Breed_StaffordshireBullTerrier" xml:space="preserve">
+    <value>Стаффордширський бультер'єр</value>
+  </data>
+  <data name="Breed_Taigan" xml:space="preserve">
+    <value>Тайган</value>
+  </data>
+  <data name="Breed_ThaiRidgeback" xml:space="preserve">
+    <value>Тайський ріджбек</value>
+  </data>
+  <data name="Breed_Fee" xml:space="preserve">
+    <value>Такса</value>
+  </data>
+  <data name="Breed_TibetanMastiff" xml:space="preserve">
+    <value>Тибетський мастиф</value>
+  </data>
+  <data name="Breed_TibetanSpaniel" xml:space="preserve">
+    <value>Тибетський спанієль</value>
+  </data>
+  <data name="Breed_TibetanTerrier" xml:space="preserve">
+    <value>Тибетський тер'єр</value>
+  </data>
+  <data name="Breed_TosaInu" xml:space="preserve">
+    <value>Тоса-іну</value>
+  </data>
+  <data name="Breed_Whippet" xml:space="preserve">
+    <value>Уіппет</value>
+  </data>
+  <data name="Breed_PharaohHound" xml:space="preserve">
+    <value>Фараонова собака</value>
+  </data>
+  <data name="Breed_FilaBrasileiro" xml:space="preserve">
+    <value>Філа бразілейро</value>
+  </data>
+  <data name="Breed_FinnishLaika" xml:space="preserve">
+    <value>Фінська лайка</value>
+  </data>
+  <data name="Breed_FlatRetriever" xml:space="preserve">
+    <value>Флет ретрівер</value>
+  </data>
+  <data name="Breed_FrenchBulldog" xml:space="preserve">
+    <value>Французький бульдог</value>
+  </data>
+  <data name="Breed_Harrier" xml:space="preserve">
+    <value>Хар'єр</value>
+  </data>
+  <data name="Breed_Husky" xml:space="preserve">
+    <value>Хаскі </value>
+  </data>
+  <data name="Breed_Hovawart" xml:space="preserve">
+    <value>Ховаварт</value>
+  </data>
+  <data name="Breed_Zvergschnauzer" xml:space="preserve">
+    <value>Цвергшнауцер</value>
+  </data>
+  <data name="Breed_ChowChow" xml:space="preserve">
+    <value>Чау Чау</value>
+  </data>
+  <data name="Breed_CzechoslovakianWolfdog" xml:space="preserve">
+    <value>Чехословацька вовча собака</value>
+  </data>
+  <data name="Breed_Chinook" xml:space="preserve">
+    <value>Чинук</value>
+  </data>
+  <data name="Breed_CirnecoDelEtna" xml:space="preserve">
+    <value>Чирнеко дель етна</value>
+  </data>
+  <data name="Breed_Chihuahua" xml:space="preserve">
+    <value>Чихуахуа</value>
+  </data>
+  <data name="Breed_Chongqing" xml:space="preserve">
+    <value>Чунцін</value>
+  </data>
+  <data name="Breed_Sharpey" xml:space="preserve">
+    <value>Шарпей</value>
+  </data>
+  <data name="Breed_Sheltie" xml:space="preserve">
+    <value>Шелті</value>
+  </data>
+  <data name="Breed_ShihTzu" xml:space="preserve">
+    <value>Ши-тцу </value>
+  </data>
+  <data name="Breed_Schipperke" xml:space="preserve">
+    <value>Шипперке</value>
+  </data>
+  <data name="Breed_ScottishGreyhound" xml:space="preserve">
+    <value>Шотландський хорт</value>
+  </data>
+  <data name="Breed_ScottishSetter" xml:space="preserve">
+    <value>Шотландський сетер</value>
+  </data>
+  <data name="Breed_EntlebucherZennenhund" xml:space="preserve">
+    <value>Ентлебухер зенненхунд</value>
+  </data>
+  <data name="Breed_AiredaleTerrier" xml:space="preserve">
+    <value>Ердельтер'єр</value>
   </data>
   <data name="Breed_EstonianHound" type="System.Resources.ResXNullRef, System.Windows.Forms">
     <value />
   </data>
+  <data name="Breed_SouthAfricanBoerboel" xml:space="preserve">
+    <value>Південноафриканський бурбуль</value>
+  </data>
+  <data name="Breed_SouthRussianShepherd" xml:space="preserve">
+    <value>Південноросійська вівчарка</value>
+  </data>
+  <data name="Breed_Jagdterrier" xml:space="preserve">
+    <value>Ягдтер'єр</value>
+  </data>
+  <data name="Breed_JapaneseChin" xml:space="preserve">
+    <value>Японський хін</value>
+  </data>
   <data name="Breed_JapaneseSpitz" type="System.Resources.ResXNullRef, System.Windows.Forms">
     <value />
+  </data>
+  <data name="Breed_NorwichTerrier" xml:space="preserve">
+    <value>Норвіч тер'єр</value>
   </data>
   <data name="Back" xml:space="preserve">
     <value>Назад</value>
