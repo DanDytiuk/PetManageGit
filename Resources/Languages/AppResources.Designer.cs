@@ -160,6 +160,51 @@ namespace PetManage.Resources.Languages {
         }
         
         /// <summary>
+        ///   Ищет локализованную строку, похожую на Bad.
+        /// </summary>
+        public static string Appetite_Bad {
+            get {
+                return ResourceManager.GetString("Appetite_Bad", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Beautiful.
+        /// </summary>
+        public static string Appetite_Beautiful {
+            get {
+                return ResourceManager.GetString("Appetite_Beautiful", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Good.
+        /// </summary>
+        public static string Appetite_Good {
+            get {
+                return ResourceManager.GetString("Appetite_Good", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Normal.
+        /// </summary>
+        public static string Appetite_Normal {
+            get {
+                return ResourceManager.GetString("Appetite_Normal", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на VeryBad.
+        /// </summary>
+        public static string Appetite_VeryBad {
+            get {
+                return ResourceManager.GetString("Appetite_VeryBad", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Ищет локализованную строку, похожую на Back.
         /// </summary>
         public static string Back {
@@ -2959,6 +3004,33 @@ namespace PetManage.Resources.Languages {
         }
         
         /// <summary>
+        ///   Ищет локализованную строку, похожую на Female.
+        /// </summary>
+        public static string Gender_Female {
+            get {
+                return ResourceManager.GetString("Gender_Female", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Male.
+        /// </summary>
+        public static string Gender_Male {
+            get {
+                return ResourceManager.GetString("Gender_Male", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Other.
+        /// </summary>
+        public static string Gender_Other {
+            get {
+                return ResourceManager.GetString("Gender_Other", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Ищет локализованную строку, похожую на Language.
         /// </summary>
         public static string Language {
@@ -2991,6 +3063,33 @@ namespace PetManage.Resources.Languages {
         public static string Theme {
             get {
                 return ResourceManager.GetString("Theme", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Diagnostic.
+        /// </summary>
+        public static string TypeHealthOperation_Diagnostic {
+            get {
+                return ResourceManager.GetString("TypeHealthOperation_Diagnostic", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Physiological.
+        /// </summary>
+        public static string TypeHealthOperation_Physiological {
+            get {
+                return ResourceManager.GetString("TypeHealthOperation_Physiological", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Symptoms.
+        /// </summary>
+        public static string TypeHealthOperation_Symptoms {
+            get {
+                return ResourceManager.GetString("TypeHealthOperation_Symptoms", resourceCulture);
             }
         }
         

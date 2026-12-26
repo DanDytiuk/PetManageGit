@@ -117,9 +117,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="AnimalType_Cat" xml:space="preserve">
-    <value>Кіт</value>
-  </data>
   <data name="AnimalType_Dog" xml:space="preserve">
     <value>Пес</value>
   </data>
@@ -234,9 +231,8 @@
   <data name="Breed_Burmilla" xml:space="preserve">
     <value>Бурміла</value>
   </data>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="Breed_CaliforniaShiningCat" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Breed_CaliforniaShiningCat" xml:space="preserve">
+    <value>Каліфорнійський яскравий кіт</value>
   </data>
   <data name="Breed_Canaan" xml:space="preserve">
     <value>Ханаанська</value>
@@ -835,8 +831,8 @@
   <data name="Breed_MittelSchnauzer" xml:space="preserve">
     <value>Міттельшнауцер</value>
   </data>
-  <data name="Breed_Pug" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Breed_Pug" xml:space="preserve">
+    <value>Мопс</value>
   </data>
   <data name="Breed_MoscowWatchDog" xml:space="preserve">
     <value>Московська сторожова</value>
@@ -892,8 +888,8 @@
   <data name="Breed_PyreneanShepherd" xml:space="preserve">
     <value>Піренейська вівчарка</value>
   </data>
-  <data name="Breed_PyreneanMastiff" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Breed_PyreneanMastiff" xml:space="preserve">
+    <value>Піренський майстер</value>
   </data>
   <data name="Breed_IbizanHound" xml:space="preserve">
     <value>Поденко ібіценко</value>
@@ -922,8 +918,8 @@
   <data name="Breed_RafeiraDoAlentejo" xml:space="preserve">
     <value>Рафейру ду Алентежу</value>
   </data>
-  <data name="Breed_Riesenschnauzer" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Breed_Riesenschnauzer" xml:space="preserve">
+    <value>Ризеншнауцер</value>
   </data>
   <data name="Breed_RhodesianRidgeback" xml:space="preserve">
     <value>Родезійський ріджбек</value>
@@ -1072,8 +1068,8 @@
   <data name="Breed_AiredaleTerrier" xml:space="preserve">
     <value>Ердельтер'єр</value>
   </data>
-  <data name="Breed_EstonianHound" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Breed_EstonianHound" xml:space="preserve">
+    <value>Естонський дог</value>
   </data>
   <data name="Breed_SouthAfricanBoerboel" xml:space="preserve">
     <value>Південноафриканський бурбуль</value>
@@ -1087,13 +1083,40 @@
   <data name="Breed_JapaneseChin" xml:space="preserve">
     <value>Японський хін</value>
   </data>
-  <data name="Breed_JapaneseSpitz" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Breed_JapaneseSpitz" xml:space="preserve">
+    <value>Японський спіць</value>
   </data>
   <data name="Breed_NorwichTerrier" xml:space="preserve">
     <value>Норвіч тер'єр</value>
   </data>
   <data name="Back" xml:space="preserve">
     <value>Назад</value>
+  </data>
+  <data name="Gender_Male" xml:space="preserve">
+    <value>Чоловіча стать (кібель)</value>
+  </data>
+  <data name="Gender_Female" xml:space="preserve">
+    <value>Жіноча стать (сука)</value>
+  </data>
+  <data name="Gender_Other" xml:space="preserve">
+    <value>Інше</value>
+  </data>
+  <data name="AnimalType_Cat" xml:space="preserve">
+    <value>Кіт</value>
+  </data>
+  <data name="Appetite_Beautiful" xml:space="preserve">
+    <value>Чудовий апетит</value>
+  </data>
+  <data name="Appetite_Normal" xml:space="preserve">
+    <value>Нормальний апетит</value>
+  </data>
+  <data name="Appetite_Good" xml:space="preserve">
+    <value>Добрий апетит</value>
+  </data>
+  <data name="Appetite_Bad" xml:space="preserve">
+    <value>Поганий апетит</value>
+  </data>
+  <data name="Appetite_VeryBad" xml:space="preserve">
+    <value>Дуже поганий апетит</value>
   </data>
 </root>
